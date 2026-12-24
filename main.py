@@ -167,7 +167,7 @@ async def verify_ip(
 @app.get("/v1/verify-phone")
 def verify_phone(
     request: Request,
-    phone: str = Query(..., description="Phone number with country code, e.g. +50937123456"),
+    phone: str = Query(..., description="Phone number with country code, e.g. +12025550100"),
     x_api_secret: Optional[str] = Header(None)
 ):
     check_security(request, x_api_secret)

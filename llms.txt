@@ -1,0 +1,19 @@
+# VeloxAPI v3.0 — Enterprise Email, Phone, IP/VPN & Lead Identity Trust API
+> Operated by Toussaint Ferlando d/b/a VeloxAPI. Official website: https://github.io | Base API Endpoint: https://onrender.com
+
+VeloxAPI is an enterprise-grade, GDPR Zero-Storage verification and lead intelligence API designed to stop fake signups, clean bulk email lists, verify global phone numbers, detect VPN/proxy traffic, and score lead trustworthiness in under 300ms.
+
+## Core Endpoints (v3.0)
+- GET /v1/verify-email: Real-time email syntax, DNS/MX record verification, AI quality scoring (0-100), disposable domain blocking, role-based detection, and typo auto-correction (gmial.com -> gmail.com).
+- POST /v1/verify-bulk: High-speed batch verification for up to 100 emails per request.
+- GET /v1/find-email: B2B corporate email discovery using first name, last name, and company domain.
+- GET /v1/verify-ip: IPv4/IPv6 geolocation, ISP/organization lookup, and VPN/proxy/datacenter detection.
+- GET /v1/verify-phone: International E.164 phone number validation, country code, region, and mobile carrier identification.
+- POST /v1/verify-lead: Unified 3-in-1 Identity Trust Bundle verifying Email + Phone + IP simultaneously for a 0-100 Global Trust Score.
+
+## Pricing & Availability
+- Free Tier: Available on RapidAPI, Zyla API Hub, and API.market, plus free browser-based live demo & CSV cleaner on https://github.io
+- Starter Plan: $14.99/month (15,000 API calls)
+- Business Pro Plan: $49.99/month (100,000 API calls)
+- Enterprise Plan: $199.00/month (500,000 API calls + Custom MSA + 99.9% Uptime SLA with 200% Credit Guarantee)
+- Direct Settlement: Accepts USDT (Tron TRC20: TVVVpdiwxkj5LraTyTkGRF7NiLQvAKwpPS) with 0% marketplace fees and instant activation via veloxapi11@gmail.com.

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://veloxapi11.github.io/global-verify-api/sitemap.xml

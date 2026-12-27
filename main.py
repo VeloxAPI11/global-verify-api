@@ -7,7 +7,7 @@ from pydantic import BaseModel
 from typing import List, Optional
 
 app = FastAPI(title="VeloxAPI Global Verification & Identity Trust API v3.0", version="3.0.0")
-MASTER_SECRET_KEY = os.getenv("API_SECRET_KEY", os.getenv("API_SECRET", "VeloxSecret_2026_Shield"))
+MASTER_SECRET_KEY = os.getenv("API_SECRET_KEY") or os.getenv("API_SECRET")
 request_history = defaultdict(list)
 MX_CACHE = {}
 
@@ -17,7 +17,7 @@ ROLES = {"admin", "administrator", "support", "info", "sales", "contact", "help"
 TYPOS = {"gmial.com": "gmail.com", "gmal.com": "gmail.com", "gmai.com": "gmail.com", "gnail.com": "gmail.com", "gmail.co": "gmail.com", "yaho.com": "yahoo.com", "yahooo.com": "yahoo.com", "hotmal.com": "hotmail.com", "hotmial.com": "hotmail.com", "outlok.com": "outlook.com", "iclod.com": "icloud.com"}
 
 def check_security(request: Request, x_api_secret: Optional[str]):
-    if MASTER_SECRET_KEY and x_api_secret != MASTER_SECRET_KEY:
+    if not MASTER_SECRET_KEY or x_api_secret != MASTER_SECRET_KEY:
         raise HTTPException(status_code=401, detail="Unauthorized: Invalid x-api-secret")
     ip = request.client.host if request.client else "unknown"
     now = time.time()

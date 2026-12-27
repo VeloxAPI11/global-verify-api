@@ -35,14 +35,14 @@ footer{text-align:center;color:#9ca3af;font-size:.8rem;padding:20px 0;border-top
 <header><h2>Velox<span style="color:#3b82f6">API</span> v3.0</h2><span class="badge">● 99.9% SLA (200% Credit) · GDPR Zero-Storage</span></header>
 <section class="hero">
 <h1>3-in-1 Enterprise Verification: Email + Phone + IP/VPN Shield</h1>
-<p>AI Quality Scoring, Typo Auto-Fix, Bulk CSV Cleaning, B2B Email Finder &amp; Unified Lead Trust — zero data retention.</p>
+<p>Heuristic Quality Scoring, Typo Auto-Fix, Bulk CSV Cleaning, B2B Email Finder &amp; Unified Lead Trust — zero data retention.</p>
 <div class="btns">
 <a href="https://rapidapi.com" target="_blank" class="btn b1">Start Free on RapidAPI</a>
 <a href="https://zylalabs.com" target="_blank" class="btn b3">Subscribe on Zyla Hub</a>
 <a href="#contract" class="btn b2">Enterprise Contract &amp; USDT</a>
 </div></section>
 <section class="box">
-<h3>⚡ Live Email &amp; AI Typo Sandbox (Free Demo)</h3>
+<h3>⚡ <h3>Live Email &amp; Typo Sandbox (Browser Demo — Syntax, Typo &amp; Disposable Check)</h3>
 <div class="row"><input type="email" id="em" value="alex@gmial.com"><button class="btn b1" onclick="demo()">Verify Now</button></div>
 <pre id="out">{ "status": "Ready — click Verify Now" }</pre>
 </section>
@@ -53,13 +53,13 @@ footer{text-align:center;color:#9ca3af;font-size:.8rem;padding:20px 0;border-top
 </section>
 <section class="box">
 <h3>💻 Quick Integration Code (cURL &amp; Python)</h3>
-<pre>curl -H "x-api-secret: YOUR_KEY" "https://onrender.com"</pre>
+<pre>curl -H "x-api-secret: YOUR_KEY" "https://global-verify-api.onrender.com/v1/verify-email?email=ceo@stripe.com"</pre>
 <pre>import requests
 r = requests.get("https://onrender.com", params={"email":"ceo@stripe.com"}, headers={"x-api-secret":"YOUR_KEY"})
 print(r.json())</pre>
 </section>
 <div class="grid">
-<div class="card"><h4>1. Email + AI Score &amp; Typo Fix</h4><p><code>GET /v1/verify-email</code> — 0–100 score, MX check &amp; typo auto-fix.</p></div>
+<div class="card"><h4>1. Email + Quality Score &amp; Typo Fix</h4><p><code>GET /v1/verify-email</code> — 0–100 score, MX check, disposable &amp; typo fix.</p></div>
 <div class="card"><h4>2. Bulk Verification (100x)</h4><p><code>POST /v1/verify-bulk</code> — Clean up to 100 emails in 1 call.</p></div>
 <div class="card"><h4>3. B2B Email Finder</h4><p><code>GET /v1/find-email</code> — Find corporate emails by name &amp; domain.</p></div>
 <div class="card"><h4>4. IP, VPN &amp; Proxy Shield</h4><p><code>GET /v1/verify-ip</code> — Detect country, ISP, VPNs &amp; proxies.</p></div>

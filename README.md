@@ -27,3 +27,8 @@
 ## Security & Legal Compliance
 * **GDPR & CCPA Zero-Storage Policy:** All submitted emails, phone numbers, and IP addresses are processed strictly in volatile RAM and are never logged, stored, or shared with third parties.
 * **99.9% Uptime SLA:** Backed by automated 24/7 health monitoring and a 200% double-quota credit guarantee.
+## Security, Scoring Methodology & Zero-Storage Architecture
+- **Deterministic Heuristic Scoring (0–100):** Our quality score combines RFC 5322 syntax validation, live DNS MX mail server resolution, disposable/role-account detection, and Levenshtein typo analysis (`gmial.com` -> `gmail.com`) without relying on black-box third-party AI models.
+- **Browser Sandbox vs. Production API:** The free web demo runs lightweight client-side syntax/typo checks directly in your browser. Full live DNS MX resolution, carrier lookup, and IP/VPN intelligence execute on our production API endpoints.
+- **Strict Zero-Storage & Ephemeral RAM:** No submitted emails, phone numbers, or IP payloads are ever logged or saved to disk. Ephemeral in-memory rate-limiting counters auto-purge every 60 seconds, and public domain MX status caches expire automatically.
+- 

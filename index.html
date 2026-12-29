@@ -1,100 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="google-site-verification" content="PaoCiJTZgwcOITPZv81M0JO-P_bSq2g7sMekKqB91cs" />
-<meta name="msvalidate.01" content="3C738398012E85761E8D1DCEF8AB9B4B" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>VeloxAPI v3.0 — Enterprise Email, Phone, IP & Lead Trust API</title>
+<meta name="description" content="Enterprise real-time Email Verification, Heuristic Quality Score, 100x Bulk Cleaner, B2B Email Finder, IP/VPN Shield & Global Phone Validator with GDPR Zero-Storage.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,sans-serif}
-body{background:#0b1120;color:#f3f4f6;line-height:1.5;padding:16px}
-.w{max-width:980px;margin:0 auto}
-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding-bottom:14px;border-bottom:1px solid #1f2937}
-.badge{background:#064e3b;color:#6ee7b7;padding:4px 10px;border-radius:99px;font-size:.76rem;font-weight:700}
-.hero{text-align:center;padding:28px 6px}
-.hero h1{font-size:1.8rem;margin-bottom:10px}
-.hero p{color:#9ca3af;max-width:650px;margin:0 auto 18px}
-.btns{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
-.btn{padding:11px 16px;border-radius:10px;font-weight:700;text-decoration:none;cursor:pointer;border:none;font-size:.88rem}
-.b1{background:#3b82f6;color:#fff}.b2{background:#10b981;color:#052e16}.b3{border:1px solid #374151;color:#fff;background:transparent}
-.box{background:#111827;border:1px solid #1f2937;border-radius:14px;padding:18px;margin:16px 0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#060b19;color:#e2e8f0;line-height:1.6}
+.wrap{max-width:1050px;margin:auto;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid #1e293b;flex-wrap:wrap;gap:10px}
+.badge{background:#0284c722;border:1px solid #38bdf855;color:#38bdf8;padding:4px 12px;border-radius:99px;font-size:.8rem;font-weight:600}
+.hero{text-align:center;padding:45px 10px 30px}
+.hero h1{font-size:2.2rem;color:#fff;margin-bottom:12px}
+.hero p{color:#94a3b8;max-width:680px;margin:0 auto 24px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.92rem;cursor:pointer;border:none}
+.b1{background:#2563eb;color:#fff}.b2{background:#1e293b;color:#e2e8f0;border:1px solid #334155}
+.box{background:#0f172a;border:1px solid #1e293b;border-radius:14px;padding:22px;margin:22px 0}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
-input[type=email],input[type=text],select{flex:1;min-width:180px;padding:10px;border-radius:9px;border:1px solid #374151;background:#030712;color:#fff}
-pre{background:#030712;border:1px solid #1f2937;border-radius:9px;padding:12px;overflow-x:auto;font-size:.78rem;color:#34d399;margin-top:10px;white-space:pre-wrap}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:16px 0}
-.card{background:#111827;border:1px solid #1f2937;border-radius:12px;padding:15px}
-.card p{color:#9ca3af;font-size:.85rem;margin-top:6px}
-.usdt{background:#022c22;border:1px solid #059669;border-radius:12px;padding:14px;margin-top:14px}
-.addr{background:#030712;padding:9px;border-radius:8px;font-family:monospace;font-size:.83rem;word-break:break-all;color:#6ee7b7;margin:8px 0}
-details{background:#030712;border:1px solid #1f2937;border-radius:9px;padding:11px;margin-top:8px}
-summary{font-weight:700;cursor:pointer;color:#93c5fd}
-footer{text-align:center;color:#9ca3af;font-size:.8rem;padding:20px 0;border-top:1px solid #1f2937;margin-top:22px}
+input[type=email],input[type=text],select{flex:1;min-width:180px;padding:10px;border-radius:8px;border:1px solid #334155;background:#020617;color:#fff}
+pre{background:#020617;border:1px solid #1e293b;border-radius:8px;padding:12px;overflow-x:auto;font-size:.83rem;color:#38bdf8;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:16px 0}
+.card{background:#111827;border:1px solid #1f2937;border-radius:12px;padding:16px}
+.card p{color:#9ca3af;font-size:.88rem;margin-top:6px}
+.usdt{background:#022c22;border:1px solid #059669;border-radius:12px;padding:16px;margin-top:14px}
+.addr{background:#020617;padding:10px;border-radius:8px;font-family:monospace;font-size:.88rem;word-break:break-all;color:#34d399;margin:8px 0}
+details{background:#020617;border:1px solid #1e293b;border-radius:8px;padding:12px;margin-top:8px}
+summary{font-weight:600;cursor:pointer;color:#93c5fd}
+footer{text-align:center;color:#64748b;font-size:.85rem;padding:24px 0;border-top:1px solid #1e293b;margin-top:24px}
 </style>
 </head>
-<body><div class="w">
-<header><h2>Velox<span style="color:#3b82f6">API</span> v3.0</h2><span class="badge">● 99.9% SLA (200% Credit) · GDPR Zero-Storage</span></header>
+<body><div class="wrap">
+<header><h2>Velox<span style="color:#38bdf8">API</span> v3.0</h2><span class="badge">99.9% SLA (200% Credit) · GDPR Zero-Storage</span></header>
 <section class="hero">
 <h1>3-in-1 Enterprise Verification: Email + Phone + IP/VPN Shield</h1>
 <p>Heuristic Quality Scoring, Typo Auto-Fix, Bulk CSV Cleaning, B2B Email Finder &amp; Unified Lead Trust — zero data retention.</p>
 <div class="btns">
 <a href="https://rapidapi.com" target="_blank" class="btn b1">Start Free on RapidAPI</a>
-<a href="https://zylalabs.com" target="_blank" class="btn b3">Subscribe on Zyla Hub</a>
+<a href="https://zylalabs.com" target="_blank" class="btn b2">Subscribe on Zyla Hub</a>
 <a href="#contract" class="btn b2">Enterprise Contract &amp; USDT</a>
 </div></section>
 <section class="box">
-<h3>⚡ <h3>Live Email &amp; Typo Sandbox (Browser Demo — Syntax, Typo &amp; Disposable Check)</h3>
+<h3>Live Email &amp; Typo Sandbox (Browser Demo — Syntax, Typo &amp; Disposable Check)</h3>
 <div class="row"><input type="email" id="em" value="alex@gmial.com"><button class="btn b1" onclick="demo()">Verify Now</button></div>
-<pre id="out">{ "status": "Ready — click Verify Now" }</pre>
+<pre id="out">Status: Ready — Click Verify Now</pre>
 </section>
 <section class="box">
-<h3>📂 Free No-Code Bulk Email CSV / TXT Cleaner</h3>
+<h3>Free No-Code Bulk Email CSV / TXT Cleaner (Browser Format Preview)</h3>
 <div class="row"><input type="file" id="csv" accept=".csv,.txt"><button class="btn b2" onclick="clean()">Clean &amp; Download CSV</button></div>
-<p id="cst" style="color:#6ee7b7;font-size:.84rem;margin-top:8px"></p>
+<p id="cst" style="color:#34d399;font-size:.88rem;margin-top:8px"></p>
 </section>
 <section class="box">
-<h3>💻 Quick Integration Code (cURL &amp; Python)</h3>
-<pre>curl -H "x-api-secret: YOUR_KEY" "https://global-verify-api.onrender.com/v1/verify-email?email=ceo@stripe.com"</pre>
+<h3>Quick Integration Code (cURL &amp; Python)</h3>
+<pre>curl -H "x-api-secret: YOUR_KEY" "https://onrender.com"</pre>
 <pre>import requests
-r = requests.get("https://onrender.com", params={"email":"ceo@stripe.com"}, headers={"x-api-secret":"YOUR_KEY"})
+r = requests.get("https://onrender.com", params={"email": "ceo@stripe.com"}, headers={"x-api-secret": "YOUR_KEY"})
 print(r.json())</pre>
 </section>
 <div class="grid">
 <div class="card"><h4>1. Email + Quality Score &amp; Typo Fix</h4><p><code>GET /v1/verify-email</code> — 0–100 score, MX check, disposable &amp; typo fix.</p></div>
 <div class="card"><h4>2. Bulk Verification (100x)</h4><p><code>POST /v1/verify-bulk</code> — Clean up to 100 emails in 1 call.</p></div>
 <div class="card"><h4>3. B2B Email Finder</h4><p><code>GET /v1/find-email</code> — Find corporate emails by name &amp; domain.</p></div>
-<div class="card"><h4>4. IP, VPN &amp; Proxy Shield</h4><p><code>GET /v1/verify-ip</code> — Detect country, ISP, VPNs &amp; proxies.</p></div>
-<div class="card"><h4>5. Global Phone Validator</h4><p><code>GET /v1/verify-phone</code> — E.164 format, country &amp; carrier worldwide.</p></div>
+<div class="card"><h4>4. IP, VPN &amp; Proxy Shield</h4><p><code>GET /v1/verify-ip</code> — Detect country, ISP, VPN &amp; proxy.</p></div>
+<div class="card"><h4>5. Global Phone Validator</h4><p><code>GET /v1/verify-phone</code> — E.164 format, country &amp; carrier.</p></div>
 <div class="card"><h4>6. 3-in-1 Lead Trust Bundle</h4><p><code>POST /v1/verify-lead</code> — Verify Email + Phone + IP together.</p></div>
 </div>
 <section id="contract" class="box">
-<h3>📜 Instant Enterprise Contract &amp; USDT (TRC20) Checkout</h3>
-<p style="color:#9ca3af;font-size:.86rem;margin-top:4px">Generate your official MSA + 99.9% SLA + GDPR DPA below, or pay directly in USDT (0% fee + 30% Partner Program).</p>
+<h3>Instant Enterprise Contract &amp; USDT (TRC20) Checkout</h3>
+<p style="color:#9ca3af;font-size:.88rem;margin-top:4px">Generate your official MSA + 99.9% SLA + GDPR DPA below, or pay directly in USDT with 0% marketplace fees.</p>
 <div class="row">
 <input type="text" id="cname" placeholder="Your Company / Agency Name">
-<select id="cplan"><option value="Starter ($14.99/mo - 15k calls)">Starter ($14.99/mo - 15k calls)</option><option value="Business Pro ($49.99/mo - 100k calls)">Business Pro ($49.99/mo - 100k calls)</option><option value="Enterprise ($199/mo - 500k calls)">Enterprise ($199/mo - 500k calls)</option></select>
+<select id="cplan"><option value="Starter ($14.99/mo - 15k calls)">Starter ($14.99/mo - 15k calls)</option><option value="Business Pro ($49.99/mo - 100k calls)">Business Pro ($49.99/mo - 100k calls)</option><option value="Enterprise ($199.00/mo - 500k calls)">Enterprise ($199.00/mo - 500k calls)</option></select>
 <button class="btn b1" onclick="genDoc()">Generate Signed Contract</button>
 </div>
 <pre id="cdoc" style="display:none"></pre>
 <div class="usdt">
 <strong>Direct Settlement via USDT (Tron TRC20 Network Only):</strong>
-<div class="addr">TVVVpdiwxkj5LraTyTkGRF7NiLQvAKwpPS</div>
+<div class="addr">TVVVpdHwxkjSLraTyTk6RF7NiLQVaKwpPS</div>
 <button class="btn b2" onclick="cp()">Copy USDT (TRC20) Address</button>
-<span id="msg" style="margin-left:8px;color:#6ee7b7;font-size:.84rem"></span>
-<p style="color:#a7f3d0;font-size:.82rem;margin-top:8px">Send signed contract / TxID to <strong>veloxapi11@gmail.com</strong> for instant API key activation.</p>
+<span id="msg" style="margin-left:8px;color:#34d399;font-size:.88rem"></span>
+<p style="color:#a7f3d0;font-size:.82rem;margin-top:8px">Send signed contract + TxID to <strong>veloxapi11@gmail.com</strong> for instant API key activation.</p>
 </div></section>
 <section class="box">
-<h3>⚖️ Legal Policies (MSA, 200% Credit SLA &amp; GDPR DPA)</h3>
-<details><summary>1. GDPR &amp; CCPA Data Processing Agreement (Zero-Storage)</summary><p style="color:#9ca3af;font-size:.83rem;margin-top:6px">VeloxAPI processes all emails, phones, and IPs strictly in RAM. Zero PII is logged, stored, or shared.</p></details>
-<details><summary>2. Industry-Leading 200% Credit SLA (99.9% Uptime)</summary><p style="color:#9ca3af;font-size:.83rem;margin-top:6px">If monthly availability drops below 99.9%, Client receives a 200% double-quota credit next cycle.</p></details>
-<details><summary>3. Terms of Service &amp; 30% Partner Program</summary><p style="color:#9ca3af;font-size:.83rem;margin-top:6px">Operated by Toussaint Ferlando d/b/a VeloxAPI (Arcahaie, Haiti). 60-day credit rollover &amp; 30% recurring partner commission.</p></details>
+<h3>Legal Policies (MSA, 200% Credit SLA &amp; GDPR DPA)</h3>
+<details><summary>1. GDPR &amp; CCPA Data Processing Agreement (Zero-Storage)</summary><p style="color:#9ca3af;font-size:.88rem;margin-top:6px">VeloxAPI processes all email, phone, and IP payloads strictly in ephemeral RAM. Zero payloads are logged, stored, or resold.</p></details>
+<details><summary>2. Industry-Leading 200% Credit SLA (99.9% Uptime)</summary><p style="color:#9ca3af;font-size:.88rem;margin-top:6px">If monthly uptime falls below 99.9%, Enterprise subscribers receive a 200% double-quota credit refund.</p></details>
+<details><summary>3. Terms of Service &amp; 30% Partner Program</summary><p style="color:#9ca3af;font-size:.88rem;margin-top:6px">No unlawful spam usage. Approved integration partners earn 30% recurring revenue share.</p></details>
 </section>
 <footer>VeloxAPI Global Infrastructure · Toussaint Ferlando d/b/a VeloxAPI · Endpoint: <code>https://onrender.com</code></footer>
 </div>
 <script>
-const ty={"gmial.com":"gmail.com","gmal.com":"gmail.com","yaho.com":"yahoo.com","hotmal.com":"hotmail.com","outlok.com":"outlook.com"};
+const ty={"gmial.com":"gmail.com","gmal.com":"gmail.com","gamil.com":"gmail.com","yaho.com":"yahoo.com","hotmal.com":"hotmail.com","outlok.com":"outlook.com","iclod.com":"icloud.com"};
 const dp=["mailinator.com","tempmail.com","10minutemail.com","guerrillamail.com","yopmail.com"];
-function demo(){const e=document.getElementById("em").value.trim().toLowerCase();if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){document.getElementById("out").textContent='{"valid":false}';return}const[u,d]=e.split("@"),fx=ty[d]?u+"@"+ty[d]:null,isD=dp.includes(d);document.getElementById("out").textContent=JSON.stringify({email:e,valid:!fx&&!isD,quality_score:isD?15:(fx?50:95),did_you_mean:fx,disposable:isD,gdpr_storage:"zero_retained"},null,2)}
-function clean(){const f=document.getElementById("csv").files[0];if(!f)return alert("Select a .csv or .txt file");const r=new FileReader();r.onload=ev=>{const ls=ev.target.result.split(/\r?\n/).map(x=>x.trim().toLowerCase()).filter(Boolean);let out=["email,status,suggestion"],g=0;ls.forEach(l=>{const m=l.match(/[a-z0-9_.+-]+@[a-z0-9-]+\.[a-z0-9-.]+/);if(!m)return;const em=m[0],[u,d]=em.split("@");if(dp.includes(d))return;const s=ty[d]?u+"@"+ty[d]:"";out.push((s||em)+",deliverable,"+s);g++});const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([out.join("\n")],{type:"text/csv"}));a.download="veloxapi_cleaned.csv";a.click();document.getElementById("cst").textContent="Done! Downloaded "+g+" clean emails."};r.readAsText(f)}
-function genDoc(){const c=document.getElementById("cname").value.trim()||"Authorized Client",p=document.getElementById("cplan").value,dt=new Date().toISOString().split("T")[0];const b=document.getElementById("cdoc");b.style.display="block";b.textContent="MASTER API AGREEMENT & GDPR DPA\nDate: "+dt+"\nProvider: Toussaint Ferlando d/b/a VeloxAPI\nClient: "+c+"\nPlan: "+p+"\nSLA: 99.9% Uptime (200% Credit) | GDPR Zero-Storage\nSigned: /s/ Toussaint Ferlando — Email copy to veloxapi11@gmail.com"}
-function cp(){navigator.clipboard.writeText("TVVVpdiwxkj5LraTyTkGRF7NiLQvAKwpPS");document.getElementById("msg").textContent="Copied!"}
+function demo(){const e=document.getElementById("em").value.trim().toLowerCase();if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){document.getElementById("out").textContent='{"is_valid": false, "error": "Invalid format"}';return;}const [u,d]=e.split("@");if(ty[d]){document.getElementById("out").textContent=JSON.stringify({email:e,is_valid:false,did_you_mean:u+"@"+ty[d],quality_score:20,source:"browser_syntax_check"},null,2);return;}if(dp.includes(d)){document.getElementById("out").textContent=JSON.stringify({email:e,is_valid:false,is_disposable:true,quality_score:10,source:"browser_syntax_check"},null,2);return;}document.getElementById("out").textContent=JSON.stringify({email:e,is_valid:true,format_status:"VALID_FORMAT",is_disposable:false,quality_score:85,note:"Browser syntax preview — full DNS/MX check runs on API"},null,2);}
+function clean(){const f=document.getElementById("csv").files;if(!f||!f[0]){return alert("Select a .csv or .txt file");}const r=new FileReader();r.onload=ev=>{const lines=ev.target.result.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);let ok=0,out=["email,format_status,suggestion"];lines.forEach(l=>{const e=l.split(",")[0].replace(/"/g,"").trim().toLowerCase();if(!e||e==="email")return;const p=e.split("@");if(p.length===2&&p[1].includes(".")){if(ty[p[1]])out.push(e+",TYPO,"+p[0]+"@"+ty[p[1]]);else if(dp.includes(p[1]))out.push(e+",DISPOSABLE,");else{out.push(e+",VALID_FORMAT,");ok++;}}else out.push(e+",INVALID_FORMAT,");});const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([out.join("\n")],{type:"text/csv"}));a.download="veloxapi_cleaned.csv";a.click();document.getElementById("cst").textContent="Done! Valid format: "+ok+" / "+Math.max(0,lines.length-1)+" emails downloaded.";};r.readAsText(f[0]);}
+function genDoc(){const c=document.getElementById("cname").value.trim()||"Authorized Client";const p=document.getElementById("cplan").value;const d=new Date().toISOString().slice(0,10);const txt=["VELOXAPI ENTERPRISE MSA + SLA + GDPR DPA","Date: "+d+" | Client: "+c+" | Plan: "+p,"Provider: Toussaint Ferlando d/b/a VeloxAPI (Arcahaie, Haiti)","1. SLA: 99.9% Uptime with 200% Credit Guarantee.","2. GDPR/CCPA: Strict Zero-Storage RAM-only processing.","3. Settlement: RapidAPI, Zyla, API.market, or Direct USDT TRC20 (TVVVpdHwxkjSLraTyTk6RF7NiLQVaKwpPS).","Signed electronically via VeloxAPI Portal."].join(String.fromCharCode(10));const el=document.getElementById("cdoc");el.style.display="block";el.textContent=txt;}
+function cp(){navigator.clipboard.writeText("TVVVpdHwxkjSLraTyTk6RF7NiLQVaKwpPS");document.getElementById("msg").textContent="Copied!";}
 </script></body></html>

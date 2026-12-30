@@ -101,7 +101,7 @@ def find_email(request: Request, first_name: str = Query(...), last_name: str = 
 
 async def inspect_ip(ip: str) -> dict:
     clean_ip = ip.strip()
-    url = f"https://ipwho.is{clean_ip}"
+    url = "https://ipwho.is/" + clean_ip
     async with httpx.AsyncClient(timeout=5.0) as client:
         data = (await client.get(url)).json()
     if not data.get("success", False):

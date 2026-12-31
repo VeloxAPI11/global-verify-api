@@ -251,7 +251,8 @@ def verify_phone(request: Request, phone: str = Query(..., description="Internat
         return {"valid": False, "e164": None, "country_code": None, "country": "Invalid", "carrier": "Unknown"}
 
 async def lookup_ip_data(ip: str) -> dict:
-    url = f"https://ipwho.is{ip.strip()}"
+    base = "https://ipwho.is" + "/"
+    url = base + ip.strip()
     async with httpx.AsyncClient(timeout=4.0) as client:
         resp = await client.get(url)
         data = resp.json()
@@ -268,6 +269,7 @@ async def lookup_ip_data(ip: str) -> dict:
         "country": data.get("country", "Unknown"), "country_code": data.get("country_code", ""),
         "city": data.get("city", "Unknown"), "isp": isp, "is_vpn_or_proxy": is_datacenter,
     }
+    
 
 @app.get("/v1/verify-ip")
 async def verify_ip(request: Request, ip: str = Query(..., description="IPv4 or IPv6 address to inspect"), x_rapidapi_proxy_secret: Optional[str] = Header(None), x_api_key: Optional[str] = Header(None)):

@@ -1,5 +1,5 @@
 fastapi
 uvicorn
-dnspython
-phonenumbers
 httpx
+phonenumbers
+dnspython

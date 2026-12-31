@@ -1,4 +1,5 @@
-https://github.com/VeloxAPI11/global-verify-api/edit/main/main.py
+import os
+
 import re
 import time
 from collections import defaultdict
@@ -388,7 +389,8 @@ def verify_phone(
         }
 
 
-async def lookup_ip_data(ip: str) -> dict:
+    url = f"https://ipwho.is{ip.strip()}"
+    
         url = f"https://ipwho.is{ip.strip()}"
     async with httpx.AsyncClient(timeout=4.0) as client:
         resp = await client.get(url)
